@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Form</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="header">
+    DOISXBILXZ
+  </div>
+
+  <div class="form">
+
+    <!-- INPUT -->
+    <input type="text" id="user" placeholder="Username Account">
+    <input type="password" id="pass" placeholder="Password Account">
+
+    <!-- BUTTON -->
+    <div class="row">
+      <button class="btn" onclick="login()">LOGIN</button>
+    </div>
+
+    <!-- TEXT -->
+    <div class="text">
+      ©DOISXBILXZ
+    </div>
+
+  </div>
+
+</div>
+
+<!-- SCRIPT LOGIN -->
+<script>
+function login() {
+  let u = document.getElementById("user").value;
+  let p = document.getElementById("pass").value;
+
+  let savedUser = localStorage.getItem("username");
+  let savedPass = localStorage.getItem("password");
+
+  if (u === savedUser && p === savedPass) {
+    window.location.href = "index.html";
+  } else {
+    alert("Username / Password salah!");
+  }
+}
+</script>
+
+</body>
+</html>

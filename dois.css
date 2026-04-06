@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  background: #000;
+  font-family: Arial;
+  color: #ad6b89;
+  text-align: center;
+}
+
+/* CONTAINER */
+.container {
+  padding: 20px;
+}
+
+/* HEADER */
+.title-top {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: #ad6b89;
+}
+
+/* CARD */
+.card {
+  margin-top: 20px;
+  padding: 20px;
+
+  border-radius: 20px;
+
+  border: 1px solid #ad6b89;
+  box-shadow : 0px 0px 10px #ad6b89;  background: #000;
+}
+.logo {
+  width: 100px;
+  border-radius: 30%;
+  margin-bottom: 0px;
+}
+
+/* TITLE */
+h1 {
+  margin-bottom: 20px;
+}
+
+/* LABEL */
+label {
+  display: block;
+  text-align: left;
+  margin-top: 15px;
+  font-size: 12px;
+}
+
+/* INPUT */
+input {
+  width: 98%;
+  padding: 8px;
+  margin-top: 5px;
+
+  border-radius: 13px;
+  border: 1px solid #ad6b89;
+
+  background: transparent;
+  color: #ad6b89;
+  outline: none;
+}
+
+/* BUTTON */
+.gold-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+
+  border-radius: 15px;
+  border: 1px solid #ad6b89;
+
+  color: black;
+  font-weight: bold;
+
+  background: linear-gradient(45deg, #ad6b89, #ff4ecd, #200017);
+
+  box-shadow: 0 0 10px #ad6b89;
+              0 0 5px #ff4ecd
+              0 0 4px #200017
+}
+
+/* GARIS */
+hr {
+  margin: 20px 0;
+  border: 1px solid #ad6b89;
+}
+
+/* BOTTOM */
+.bottom {
+  margin-top: 20px;
+}
